@@ -13,7 +13,7 @@ O objetivo é demonstrar técnicas de **carregamento, limpeza, transformação e
   ## ▶️ Como executar
 
   ### Clone este repositório:
-  git clone
+  git clone https://github.com/anajugrzyb/dados_python.git
 
   ### Instale as dependências:
   pip install pandas matplotlib seaborn jupyter
